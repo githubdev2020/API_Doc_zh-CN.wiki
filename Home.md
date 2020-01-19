@@ -1,1 +1,22 @@
-Welcome to the API_Doc_zh-CN wiki!
+# REST API
+## 一. 接口说明
+* [调用方式说明](https://github.com/bitforexapi/API_Docs/wiki/调用方式说明)
+* [参数说明](https://github.com/bitforexapi/API_Docs/wiki/参数说明)
+* [返回值格式说明](https://github.com/bitforexapi/API_Docs/wiki/返回值格式说明)
+* [异常代码说明](https://github.com/bitforexapi/API_Docs/wiki/异常代码说明)
+## 二. 币币交易相关接口
+* [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
+* [Ticker信息](https://github.com/bitforexapi/API_Docs/wiki/Ticker信息)
+* [深度信息](https://github.com/bitforexapi/API_Docs/wiki/深度信息)
+* [成交记录信息](https://github.com/bitforexapi/API_Docs/wiki/成交记录信息)
+* [K线信息](https://github.com/bitforexapi/API_Docs/wiki/K线信息)
+* [单币种资产信息](https://github.com/bitforexapi/API_Docs/wiki/单币种资产信息)
+* [所有币种资产信息](https://github.com/bitforexapi/API_Docs/wiki/所有币种资产信息)
+* [下单](https://github.com/bitforexapi/API_Docs/wiki/下单)
+* [批量下单](https://github.com/bitforexapi/API_Docs/wiki/批量下单)
+* [撤销订单](https://github.com/bitforexapi/API_Docs/wiki/撤销订单)
+* [批量撤单](https://github.com/bitforexapi/API_Docs/wiki/批量撤单)
+* [撤销所有订单](https://github.com/bitforexapi/API_Docs/wiki/撤销所有订单)
+* [获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/获取订单信息)
+* [批量获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/批量获取订单信息)
+* [查询用户订单信息](https://github.com/bitforexapi/API_Docs/wiki/查询用户订单信息)
