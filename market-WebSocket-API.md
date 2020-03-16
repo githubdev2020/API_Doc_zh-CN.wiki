@@ -252,15 +252,13 @@ asks为卖盘，bids为买盘
             		"price":<成交价格>,     
             		"amount",<成交量（数字货币）>，     
             		"direction",<成交方向>，    
-            		"time",<成交时间>，     
-            		"tid","<交易记录ID>"    
+            		"time",<成交时间> 
     	       },   
     	       {    
             		"price":<成交价格>,     
             		"amount",<成交量（数字货币为单位）>，       
             		"direction",<成交方向>，        
-            		"time",<成交时间>，     
-            		"tid",<交易记录ID>      
+            		"time",<成交时间>    
     	       },       
     	       ...      
     	]      
