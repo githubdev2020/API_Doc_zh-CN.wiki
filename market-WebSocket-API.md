@@ -126,52 +126,6 @@ wss://www.bitforex.com/mkapi/coinGroup1/ws
 
 ```
 
-
-
-* * *
-
-
-###### 订阅所有币对的24h tick数据
-
-* websocket.send(“[{"type":"subHq","event":"allticker","param":{}}]”);   `订阅产品的最新行情数据`
-
-> 参数
-
-| 参数名 | 类型 | 是否必填 | 默认值 | 描述 |
-| --- | --- | --- | --- |--- |
-
-
-> 响应 (json)
-
-
-
-```
-示例：
-{
-       "success": true,
-       "code": 200,
-       "version": "0.0.1"，
-       "event": "ticker",
-       "param": {"businessType":"coin-usdt-btc"},
-        "data": {
-               "startdate":<开始时间>,  
-                "enddate":<结束时间>,    
-                "high":<最高价>,
-                "last":<最新价>,
-                "low":<最低价>,
-                "open":<开盘价>,
-                "productvol":<量>,
-                 currencyvol: <交易额>,
-                 allVol: <总量>,
-                 allCurrencyVol: <总交易额>,
-                 rate: <24小时涨跌>      
-       }   
-} 
-
-```
-
-
-
 * * *
 
 ###### 订阅实时行情深度
